@@ -105,32 +105,38 @@ button:focus-visible {
   justify-content: center;
   text-align: center;
   padding: 40px 0 96px;
-  animation: fadeUp 0.55s ease both;
+  animation: fadeIn 0.25s ease both;
 }
 
 .home-name {
-  margin: 0 0 12px 0;
-  font-size: clamp(2.6rem, 6.5vw, 4.25rem);
-  font-weight: 300;
-  letter-spacing: -0.035em;
-  line-height: 1.05;
+  margin: 0 0 10px 0;
+  font-size: clamp(2.75rem, 6.5vw, 4.35rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.04;
 }
 
 .home-role {
-  margin: 0 0 24px 0;
-  font-size: 1.1rem;
-  font-weight: 300;
-  letter-spacing: 0.01em;
-  color: var(--fg-muted);
+  margin: 0 0 26px 0;
+  font-size: 1.08rem;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+  color: #b5b5b5;
 }
 
 .home-blurb {
-  margin: 0 0 36px 0;
-  max-width: 540px;
-  font-size: 0.95rem;
-  font-weight: 300;
-  line-height: 1.75;
-  color: #828282;
+  margin: 0 0 38px 0;
+  max-width: 560px;
+  font-size: 1.02rem;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: -0.01em;
+  color: #9e9e9e;
+}
+
+.home-blurb strong {
+  color: #ffffff;
+  font-weight: 500;
 }
 
 .home-blurb-line {
@@ -138,8 +144,7 @@ button:focus-visible {
 }
 
 .home-blurb-line + .home-blurb-line {
-  margin-top: 8px;
-  color: #a6a6a6;
+  margin-top: 10px;
 }
 
 .social-row {
@@ -237,31 +242,93 @@ button:focus-visible {
 }
 
 .timeline-date {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
   font-size: 0.84rem;
-  color: var(--fg-subtle);
+  color: #8a8a8a;
   padding-top: 3px;
   line-height: 1.45;
 }
 
+.timeline-loc {
+  font-size: 0.78rem;
+  color: #5c5c5c;
+}
+
 .timeline-company {
-  margin: 0 0 3px 0;
-  font-size: 1.05rem;
+  margin: 0 0 6px 0;
+  font-size: 1.08rem;
   font-weight: 600;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
 }
 
 .timeline-role {
   margin: 0 0 10px 0;
-  font-size: 0.86rem;
-  color: #8f8f8f;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #c2c2c2;
+}
+
+/* Nested promotion progression rail */
+.progression {
+  list-style: none;
+  margin: 6px 0 14px 4px;
+  padding: 0 0 0 18px;
+  border-left: 1px solid #2a2a2a;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progression-step {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 440px;
+}
+
+.progression-step::before {
+  content: '';
+  position: absolute;
+  left: -22px;
+  top: 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #000000;
+  border: 1.5px solid #555555;
+}
+
+.progression-step.is-current::before {
+  background-color: #ffffff;
+  border-color: #ffffff;
+}
+
+.progression-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #b5b5b5;
+}
+
+.progression-step.is-current .progression-title {
+  color: #ffffff;
+}
+
+.progression-dates {
+  font-size: 0.78rem;
+  color: #6b6b6b;
 }
 
 .timeline-summary {
   margin: 0;
-  font-size: 0.9rem;
-  font-weight: 300;
+  font-size: 0.92rem;
+  font-weight: 400;
   line-height: 1.7;
-  color: #a8a8a8;
+  color: #9e9e9e;
   max-width: 640px;
 }
 
@@ -423,10 +490,19 @@ button:focus-visible {
   border-bottom-color: var(--fg);
 }
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
 @keyframes fadeUp {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(6px);
   }
   to {
     opacity: 1;

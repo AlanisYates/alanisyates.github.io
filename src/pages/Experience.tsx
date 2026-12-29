@@ -10,12 +10,30 @@ export function Experience() {
       <div className="timeline">
         {EXPERIENCE.map((item) => (
           <article className="timeline-item" key={`${item.company}-${item.dates}`}>
-            <div className="timeline-date">{item.dates}</div>
+            <div className="timeline-date">
+              <span>{item.dates}</span>
+              <span className="timeline-loc">{item.location}</span>
+            </div>
+
             <div>
               <h2 className="timeline-company">{item.company}</h2>
-              <p className="timeline-role">
-                {item.role} · {item.location}
-              </p>
+
+              {item.progression ? (
+                <ol className="progression" aria-label={`${item.company} role progression`}>
+                  {item.progression.map((step) => (
+                    <li
+                      className={`progression-step${step.current ? ' is-current' : ''}`}
+                      key={step.title}
+                    >
+                      <span className="progression-title">{step.title}</span>
+                      <span className="progression-dates">{step.dates}</span>
+                    </li>
+                  ))}
+                </ol>
+              ) : (
+                <p className="timeline-role">{item.role}</p>
+              )}
+
               <p className="timeline-summary">{item.summary}</p>
             </div>
           </article>

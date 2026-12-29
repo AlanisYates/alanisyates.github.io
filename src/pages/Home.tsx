@@ -7,8 +7,15 @@ export function Home() {
       <p className="home-role">{SITE.role}</p>
 
       <p className="home-blurb">
-        <span className="home-blurb-line">{SITE.blurbLine1}</span>
-        <span className="home-blurb-line">{SITE.blurbLine2}</span>
+        <span className="home-blurb-line">
+          Full-stack and platform engineer building <strong>production web systems</strong>,{' '}
+          <strong>containerized developer platforms</strong>, and{' '}
+          <strong>AI-driven engineering workflows</strong>.
+        </span>
+        <span className="home-blurb-line">
+          Focused on reliability, observability, and data integrity in{' '}
+          <strong>high-compliance environments</strong>.
+        </span>
       </p>
 
       <div className="social-row">

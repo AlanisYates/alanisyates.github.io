@@ -1,6 +1,13 @@
+export interface RoleStep {
+  title: string;
+  dates: string;
+  current?: boolean;
+}
+
 export interface RoleEntry {
   company: string;
-  role: string;
+  role?: string;
+  progression?: RoleStep[];
   dates: string;
   location: string;
   summary: string;
@@ -15,9 +22,12 @@ export interface EducationEntry {
 export const EXPERIENCE: RoleEntry[] = [
   {
     company: 'Mantra Health',
-    role: 'Software Engineer II (promoted Aug 2024)',
     dates: 'Feb 2023 — Present',
     location: 'Remote',
+    progression: [
+      { title: 'Software Engineer II', dates: 'Aug 2024 — Present', current: true },
+      { title: 'Software Engineer', dates: 'Feb 2023 — Aug 2024' },
+    ],
     summary:
       'Full-stack and platform engineering in HIPAA-compliant healthcare across TypeScript, React, React Native, Node/GraphQL, and PostgreSQL—spanning branch-isolated containerized developer stacks, AI-driven engineering workflows, production observability, zero-downtime data migrations, and enterprise SAML SSO.',
   },
