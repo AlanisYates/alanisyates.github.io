@@ -15,7 +15,7 @@ npm run dev
 npm run build
 ```
 
-Outputs to `build/` for Vercel deployment.
+Outputs to `dist/` for Vercel deployment.
 
 ## Enabling `/projects`
 
