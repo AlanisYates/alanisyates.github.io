@@ -1,12 +1,12 @@
 import { CORE_STACK, EDUCATION, EXPERIENCE } from '../data/experience';
 
 export function Experience() {
-  const stackDelay = 0.16 + EXPERIENCE.length * 0.14;
-  const eduDelay = stackDelay + 0.14;
+  const stackDelay = 0.08 + EXPERIENCE.length * 0.08;
+  const eduDelay = stackDelay + 0.08;
 
   return (
     <section className="page-section" aria-label="Experience">
-      <div className="page-header job-fade" style={{ animationDelay: '0.04s' }}>
+      <div className="page-header job-fade" style={{ animationDelay: '0.02s' }}>
         <h1 className="page-title">Experience</h1>
       </div>
 
@@ -14,7 +14,7 @@ export function Experience() {
         {EXPERIENCE.map((item, idx) => (
           <article
             className="timeline-item job-fade"
-            style={{ animationDelay: `${0.16 + idx * 0.14}s` }}
+            style={{ animationDelay: `${0.08 + idx * 0.08}s` }}
             key={`${item.company}-${item.dates}`}
           >
             <div className="timeline-date">
