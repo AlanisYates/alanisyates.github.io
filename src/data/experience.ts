@@ -42,7 +42,7 @@ export const EXPERIENCE: RoleEntry[] = [
     company: 'IncludeHealth, Inc.',
     role: 'Front End Engineer',
     dates: 'Oct 2021 — Feb 2023',
-    location: 'Columbus, OH',
+    location: 'Remote',
     summary:
       'Built core clinical web features for a regulated digital-health platform with automated Jest and React Testing Library coverage. Co-architected an accessible Storybook component library and served as primary on-call engineer across cross-functional releases.',
     stack: ['TypeScript', 'React', 'GraphQL', 'Three.js', 'Storybook', 'Jest'],
