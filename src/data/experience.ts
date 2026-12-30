@@ -11,6 +11,7 @@ export interface RoleEntry {
   dates: string;
   location: string;
   summary: string;
+  stack: string[];
 }
 
 export interface EducationEntry {
@@ -29,7 +30,8 @@ export const EXPERIENCE: RoleEntry[] = [
       { title: 'Software Engineer', dates: 'Feb 2023 — Aug 2024' },
     ],
     summary:
-      'Full-stack and platform engineering in HIPAA-compliant healthcare across TypeScript, React, React Native, Node/GraphQL, and PostgreSQL—spanning branch-isolated containerized developer stacks, AI-driven engineering workflows, production observability, zero-downtime data migrations, and enterprise SAML SSO.',
+      'Full-stack and platform engineering in a HIPAA-compliant healthcare environment. Architected branch-isolated containerized developer stacks for parallel human and AI-agent workflows, led production reliability and observability migrations, executed zero-downtime data backfills, and delivered enterprise SAML SSO.',
+    stack: ['TypeScript', 'React', 'React Native', 'Node.js', 'GraphQL', 'PostgreSQL', 'Docker', 'Datadog'],
   },
   {
     company: 'IncludeHealth, Inc.',
@@ -37,7 +39,8 @@ export const EXPERIENCE: RoleEntry[] = [
     dates: 'Oct 2021 — Feb 2023',
     location: 'Columbus, OH',
     summary:
-      'Built customer-facing clinical web applications in TypeScript, React, and GraphQL; co-authored an accessible Storybook component system and served as primary on-call engineer across cross-functional deployments.',
+      'Built core clinical web features for a regulated digital-health platform with automated Jest and React Testing Library coverage. Co-architected an accessible Storybook component library and served as primary on-call engineer across cross-functional releases.',
+    stack: ['TypeScript', 'React', 'GraphQL', 'Storybook', 'Jest'],
   },
   {
     company: 'Communication Concepts Integration',
@@ -45,7 +48,8 @@ export const EXPERIENCE: RoleEntry[] = [
     dates: 'Jun 2020 — Oct 2021',
     location: 'Tampa, FL',
     summary:
-      'Architected Node.js microservices with RabbitMQ bridging machine learning pipelines and relational/NoSQL stores, standardized internal Express REST APIs, and led automated web-stack testing adoption.',
+      'Architected event-driven Node.js microservices with RabbitMQ to synchronize data between machine learning pipelines and relational/NoSQL databases. Built internal Express API scaffolding libraries that accelerated feature delivery and led automated web-stack testing adoption.',
+    stack: ['Node.js', 'RabbitMQ', 'Express', 'React', 'MongoDB', 'SQL'],
   },
   {
     company: 'etech events',
@@ -53,7 +57,8 @@ export const EXPERIENCE: RoleEntry[] = [
     dates: 'Jan 2020 — Mar 2020',
     location: 'Orlando, FL',
     summary:
-      'Developed responsive web-based digital signage interfaces for live event displays.',
+      'Built responsive, real-time web interfaces powering live event digital signage across multi-display venue deployments.',
+    stack: ['JavaScript', 'HTML5', 'CSS3'],
   },
 ];
 

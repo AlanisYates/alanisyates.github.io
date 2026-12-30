@@ -66,6 +66,27 @@ export function App() {
               Projects
             </a>
           )}
+
+          <a
+            href={`mailto:${SITE.email}`}
+            className="nav-cta"
+            title={SITE.email}
+            aria-label={`Contact ${SITE.name} via email`}
+          >
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-10 7L2 7" />
+            </svg>
+            <span>Contact</span>
+          </a>
         </nav>
       </header>
 
