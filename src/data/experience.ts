@@ -20,6 +20,11 @@ export interface EducationEntry {
   dates: string;
 }
 
+export interface SkillGroup {
+  category: string;
+  items: string[];
+}
+
 export const EXPERIENCE: RoleEntry[] = [
   {
     company: 'Mantra Health',
@@ -59,6 +64,29 @@ export const EXPERIENCE: RoleEntry[] = [
     summary:
       'Built responsive, real-time web interfaces powering live event digital signage across multi-display venue deployments.',
     stack: ['JavaScript', 'HTML5', 'CSS3'],
+  },
+];
+
+/**
+ * Core stack shown above Education on /experience.
+ * As Mission Console v0 -> v3 ships, add Three.js, C++20, CMake, ROS 2, etc. here.
+ */
+export const CORE_STACK: SkillGroup[] = [
+  {
+    category: 'Languages',
+    items: ['TypeScript', 'JavaScript', 'Python', 'SQL', 'Bash'],
+  },
+  {
+    category: 'Frontend & Mobile',
+    items: ['React', 'React Native (Expo)', 'GraphQL', 'Tailwind CSS', 'Storybook', 'WCAG'],
+  },
+  {
+    category: 'Backend & Data',
+    items: ['Node.js', 'Express', 'Apollo', 'PostgreSQL', 'Redis', 'MongoDB', 'RabbitMQ', 'SAML 2.0'],
+  },
+  {
+    category: 'Infra & Observability',
+    items: ['Docker', 'Traefik', 'AWS', 'CI/CD', 'Datadog', 'OpenTelemetry', 'Sentry'],
   },
 ];
 

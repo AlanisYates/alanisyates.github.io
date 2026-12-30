@@ -1,6 +1,9 @@
-import { EDUCATION, EXPERIENCE } from '../data/experience';
+import { CORE_STACK, EDUCATION, EXPERIENCE } from '../data/experience';
 
 export function Experience() {
+  const stackDelay = 0.16 + EXPERIENCE.length * 0.14;
+  const eduDelay = stackDelay + 0.14;
+
   return (
     <section className="page-section" aria-label="Experience">
       <div className="page-header job-fade" style={{ animationDelay: '0.04s' }}>
@@ -45,11 +48,20 @@ export function Experience() {
         ))}
       </div>
 
-      <div
-        className="edu-block job-fade"
-        style={{ animationDelay: `${0.16 + EXPERIENCE.length * 0.14}s` }}
-      >
-        <div className="edu-label">Education</div>
+      <div className="section-block job-fade" style={{ animationDelay: `${stackDelay}s` }}>
+        <div className="section-label">Core Stack</div>
+        <div className="skills-grid">
+          {CORE_STACK.map((group) => (
+            <div className="skill-group" key={group.category}>
+              <h3 className="skill-category">{group.category}</h3>
+              <p className="skill-items">{group.items.join(', ')}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="section-block job-fade" style={{ animationDelay: `${eduDelay}s` }}>
+        <div className="section-label">Education</div>
         <div className="edu-list">
           {EDUCATION.map((edu) => (
             <div className="edu-entry" key={edu.school}>
