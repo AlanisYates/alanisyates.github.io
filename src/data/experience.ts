@@ -39,7 +39,7 @@ export const EXPERIENCE: RoleEntry[] = [
     stack: ['TypeScript', 'React', 'React Native', 'Node.js', 'GraphQL', 'PostgreSQL', 'Docker', 'Datadog'],
   },
   {
-    company: 'IncludeHealth, Inc.',
+    company: 'IncludeHealth (now LainaHealth)',
     role: 'Front End Engineer',
     dates: 'Oct 2021 — Feb 2023',
     location: 'Remote',
