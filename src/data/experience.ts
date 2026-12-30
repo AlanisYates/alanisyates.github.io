@@ -94,6 +94,7 @@ export const CORE_STACK: SkillGroup[] = [
       'Datadog',
       'OpenTelemetry',
       'Sentry',
+      'k6',
       'Claude Code',
       'Codex',
       'MCP',
