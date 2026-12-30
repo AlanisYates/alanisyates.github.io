@@ -45,7 +45,7 @@ export const EXPERIENCE: RoleEntry[] = [
     location: 'Columbus, OH',
     summary:
       'Built core clinical web features for a regulated digital-health platform with automated Jest and React Testing Library coverage. Co-architected an accessible Storybook component library and served as primary on-call engineer across cross-functional releases.',
-    stack: ['TypeScript', 'React', 'GraphQL', 'Storybook', 'Jest'],
+    stack: ['TypeScript', 'React', 'GraphQL', 'Three.js', 'Storybook', 'Jest'],
   },
   {
     company: 'Communication Concepts Integration',
@@ -78,7 +78,7 @@ export const CORE_STACK: SkillGroup[] = [
   },
   {
     category: 'Frontend & Mobile',
-    items: ['React', 'React Native (Expo)', 'GraphQL', 'Tailwind CSS', 'Storybook', 'WCAG'],
+    items: ['React', 'React Native (Expo)', 'GraphQL', 'Three.js', 'Tailwind CSS', 'Storybook', 'WCAG'],
   },
   {
     category: 'Backend & Data',

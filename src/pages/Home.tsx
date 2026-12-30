@@ -7,15 +7,8 @@ export function Home() {
       <p className="home-role anim-focus-1">{SITE.role}</p>
 
       <p className="home-blurb anim-focus-2">
-        <span className="home-blurb-line">
-          Full-stack and platform engineer building <strong>production web systems</strong>,{' '}
-          <strong>containerized developer platforms</strong>, and{' '}
-          <strong>AI-driven engineering workflows</strong>.
-        </span>
-        <span className="home-blurb-line">
-          Focused on reliability, observability, and data integrity in{' '}
-          <strong>high-compliance environments</strong>.
-        </span>
+        Full-stack engineer building production web systems, containerized developer tooling, and
+        AI-assisted workflows in regulated environments.
       </p>
 
       <div className="social-row anim-focus-3">
