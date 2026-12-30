@@ -7,8 +7,8 @@ export function Home() {
       <p className="home-role anim-focus-1">{SITE.role}</p>
 
       <p className="home-blurb anim-focus-2">
-        Full-stack engineer building production web systems, containerized developer tooling, and
-        AI-assisted workflows in regulated environments.
+        Building reliable full-stack systems and developer infrastructure in regulated
+        environments, with a focus on observability, data integrity, and AI-assisted workflows.
       </p>
 
       <div className="social-row anim-focus-3">
