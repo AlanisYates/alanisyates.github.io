@@ -85,8 +85,19 @@ export const CORE_STACK: SkillGroup[] = [
     items: ['Node.js', 'Express', 'Apollo', 'PostgreSQL', 'Redis', 'MongoDB', 'RabbitMQ', 'SAML 2.0'],
   },
   {
-    category: 'Infra & Observability',
-    items: ['Docker', 'Traefik', 'AWS', 'CI/CD', 'Datadog', 'OpenTelemetry', 'Sentry'],
+    category: 'Infra, DevEx & AI',
+    items: [
+      'Docker',
+      'Traefik',
+      'AWS',
+      'CI/CD',
+      'Datadog',
+      'OpenTelemetry',
+      'Sentry',
+      'Claude Code',
+      'Codex',
+      'MCP',
+    ],
   },
 ];
 
